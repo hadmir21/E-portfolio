@@ -172,6 +172,25 @@ article h2 {
 .quicktext * {
   text-align: center;
 }
+.linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem; 
+  background-color: var(--white1);
+  color: #0A66C2;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.linkedin:hover, .linkedin:focus-visible {
+  font-weight: 550;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.linkedin .bottomlogo {
+  width: 1.4rem;
+  height: auto;
+}
 @media only screen and (min-width: 180px) and (max-width: 1150px) {
   #mainlinks {
   flex-direction: column;
